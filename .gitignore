@@ -1,0 +1,27 @@
+# Ignore log files
+*.log
+
+# Ignore environment files
+.env
+
+# Ignore dataset folder
+Datasets/
+datasets/
+
+# Ignore result folder
+Results/
+Result/
+results/
+result/
+
+# Ignore events files
+events.out.*
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
